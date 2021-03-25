@@ -23,7 +23,7 @@ Sollten Sie ein bereits sehr erfahrener Linux- & Java-Nutzer sein, können Sie s
 
 Das ZIP-Archiv ist besonders für Linux geeignet, da es alle benötigten Dateien enthält um das Programm zu starten.
 
-1. [ZIP-Archiv herunterladen](https://cdn.kleine-vorholt.eu/software/hebk/Wer_wird_Millionaer/latest/download.php?type=zip)
+1. [ZIP-Archiv herunterladen](https://cdn.kleine-vorholt.eu/software/hebk/Wer_wird_Millionaer/dl/download.php?type=zip)
 2. Archiv in einen neuen leeren Ordner entpacken
 3. Die entpackte `wwm.jar` Datei mithilfe von **Java SE 15** ausführen
 
@@ -32,7 +32,7 @@ Achten Sie darauf, dass Sie Java SE 15 nutzen um das Programm zu starten. Ein Te
 ## EXE-Installer
 
 Der EXE-Installer kann unter Windows verwandt werden um das Programm vollautomatisch und einfach auf dem Computer zu installieren.
-1. [EXE-Installer herunterladen](https://cdn.kleine-vorholt.eu/software/hebk/Wer_wird_Millionaer/latest/download.php?type=exe)
+1. [EXE-Installer herunterladen](https://cdn.kleine-vorholt.eu/software/hebk/Wer_wird_Millionaer/dl/download.php?type=exe)
 2. Installer mit einem Doppelklick ausführen
 3. Die Anweisungen des Setup-Assistent befolgen
 4. Das Programm wird installiert und ggf. eine Verknüpfung auf dem Desktop erstellt
@@ -42,7 +42,7 @@ Bei dieser Variante benötigen Sie keine vorinstallierte Java Runtime.
 ## ISO-Image
 
 Das ISO-Image kann ab Windows 8 automatisch als virtuelle CD eingebunden werden um die Software zu installieren.
-1. [ISO-Image herunterladen](https://cdn.kleine-vorholt.eu/software/hebk/Wer_wird_Millionaer/latest/download.php?type=iso)
+1. [ISO-Image herunterladen](https://cdn.kleine-vorholt.eu/software/hebk/Wer_wird_Millionaer/dl/download.php?type=iso)
 2. ISO-Image mit einem Doppelklick einbinden.
 3. Den enthaltenen Setup-Assistenten mit einem Doppelklick ausführen
 4. Die Anweisungen des Setup-Assistent befolgen
